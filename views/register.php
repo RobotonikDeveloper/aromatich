@@ -1,6 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
+    <?php
+        require_once __DIR__ . "/../views/elements/Head.php";
+
+        $head = new Head('Регистрация');
+        $head->render();
+    ?>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>

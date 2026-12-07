@@ -7,6 +7,7 @@
     color: white;
 }
 
+
 .log-reg{
     display: flex;
     flex-direction: row;
@@ -47,6 +48,14 @@ body{
     font-size: 18px;
 }
 
+.btn-danger{
+    background-color: #b83333;
+}
+
+.btn-danger:hover{
+    background-color: #d83c3c;
+}
+
 header nav{
     text-align: center;
     flex: 1;
@@ -74,6 +83,17 @@ main{
 }
 
 form {
+    padding: 10px;
+    background-color: #5C4033;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 400px;
+    box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.2);
+}
+
+.profile{
     padding: 10px;
     background-color: #5C4033;
     border-radius: 10px;

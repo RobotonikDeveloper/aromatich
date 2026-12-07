@@ -1,4 +1,5 @@
 <?php
+    require_once __DIR__ . "/../views/elements/Head.php";
     session_start();
     $user = $_SESSION['user'] ?? null;
 ?>
@@ -6,10 +7,10 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/assets/style.css">
+    <?php
+        $head = new Head('Home Page');
+        $head->render();
+    ?>
 </head>
 <body>
     <header>
@@ -20,14 +21,12 @@
         <nav>
             <a href="" class="btn">Главная</a>
             <a href="" class="btn">Меню</a>
-            <a href="" class="btn">Акции</a>
-            <a href="" class="btn">О кофейне</a>
-            <a href="" class="btn">Отзывы</a>
             <a href="" class="btn">Контакты</a>
         </nav>
         <?php if ($user): ?>
             <div class="log-reg">
-                <p>Привет, <?= $user['email'] ?></p>
+                <!-- <p>Привет, <?= $user['email'] ?></p> -->
+                <a href="./lk.php/?id=<?=  $user['id'] ?>" class="btn">Личный кабинет</a>
                 <a href="/actions/logout.php" class="btn">Выйти</a>
             </div>
         <?php else: ?>
@@ -37,7 +36,7 @@
             </div>
         <?php endif; ?>
     </header>
-    <main>
+    <main class="coffee-bg">
 
     </main>
     <footer>
